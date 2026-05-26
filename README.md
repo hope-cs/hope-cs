@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Final Year CS Student<br>🔭 Currently working on Cardiovascular Risk Assessment using Machine Learning<br>📝 Writing my Final Year Thesis on Cardiovascular Risk Prediction <br>🐍 Python Programming Intern @CodeAlpha<br>🤝 I’m looking for help with Understanding advanced CNN optimization techniques and research-level experimentation.<br>🌱 I’m currently learning Deep learning fundamentals, CNN architecture design, and practical model evaluation in PyTorch.<br>💬 Ask me about Machine Learning, Python Programming, and Data Preprocessing<br>⚡ Fun fact I enjoy breaking down complex deep learning concepts and understanding how models actually work internally.
+🎓 Final Year CS Student<br>🔭 Currently working on Cardiovascular Risk Assessment using Machine Learning<br>📝 Writing my Final Year Thesis on Cardiovascular Risk Prediction <br>🐍 Python Programming Intern @CodeAlpha<br>🤝 I'm looking for help with Advanced ML model optimization and research-level experimentation. <br>🌱 I'm currently learning Advanced Machine Learning techniques, model optimization, and academic research writing. <br>💬 Ask me about Machine Learning, Python Programming, and Data Preprocessing<br>⚡ Fun fact I enjoy breaking down complex deep learning concepts and understanding how models actually work internally.
 
 
 ## 🌐 Socials:
